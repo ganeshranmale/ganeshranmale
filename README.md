@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0533,50:3D1A78,100:6A2CB8&height=220&section=header&text=Ganesh%20Ranmale&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20MIS%20Reporting&descAlignY=60&descSize=20" width="100%" alt="header banner" />
 </div>
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF6EC7&center=true&vCenter=true&width=760&height=50&lines=Hi+%F0%9F%91%8B+I'm+Ganesh+Ranmale;Computer+Engineering+Student+from+Baramati;I+turn+raw+data+into+clear+insights" alt="Animated greeting" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF6EC7&center=true&vCenter=true&width=760&height=50&lines=Hi+%F0%9F%91%8B+I'm+Ganesh+Ranmale;B.Sc.+Biotechnology+Graduate+from+Pune;I+turn+raw+data+into+clear+insights" alt="Animated greeting" />
 </div>
 <p align="center">
   Building dashboards and reports with Excel, Power BI, SQL and Python.
@@ -84,8 +84,8 @@
 <details open>
   <summary><b>🎓 Education</b></summary>
   <br>
-  <b>B.E. Computer Engineering (2022–26)</b><br>
-  Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering &amp; Technology, Baramati<br><br>
+  <b>B.Sc. Biotechnology (2023–26)</b><br>
+  Dr. Babasaheb Ambedkar Marathwada University, Chhatrapati Sambhajinagar<br><br>
   <b>Data Analyst (DA) Course</b><br>
   Speedup Infotech
 </details>
@@ -104,7 +104,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=500&color=FF6EC7&center=true&vCenter=true&width=400&height=45&repeat=false&lines=Let's+Connect" alt="Let's Connect" />
 </div>
 <div data-importer="socials" align="center">
-  <a href="mailto:ganeshranmale4741@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ganeshranmale4741@gmail.com">
     <img src="https://img.shields.io/static/v1?message=ganeshranmale4741%40gmail.com&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
   </a>
   <a href="https://wa.me/919850354741">
